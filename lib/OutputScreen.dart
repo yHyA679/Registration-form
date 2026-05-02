@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+
 class OutputScreen extends StatelessWidget {
   final String? username;
   final String? password;
